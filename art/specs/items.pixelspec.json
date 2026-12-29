@@ -1,0 +1,214 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "items",
+ "canvas": [
+  14,
+  11
+ ],
+ "anchor_px": [
+  7,
+  10
+ ],
+ "palette": {
+  "k": "#140c18",
+  "w": "#ffffff",
+  "W": "#c8c8d8",
+  "r": "#d02028",
+  "f": "#e8c878",
+  "F": "#b89848",
+  "y": "#fff1b8",
+  "g": "#f0c040",
+  "b": "#3a6aa8",
+  "x": "#202028",
+  "R": "#b02828"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "flyer": [
+   "..............",
+   "..............",
+   "..............",
+   "....wwwww.....",
+   "....wWWww.....",
+   "....wwwWw.....",
+   "....wwwww.....",
+   "..............",
+   "..............",
+   "..............",
+   ".............."
+  ],
+  "comment": [
+   "..............",
+   "...wwwwwwww...",
+   "..wwwwrrwwww..",
+   "..wwwwrrwwww..",
+   "..wwwwrrwwww..",
+   "..wwwwwwwwww..",
+   "..wwwwrrwwww..",
+   "...wwwwwwww...",
+   "....ww........",
+   "...w..........",
+   ".............."
+  ],
+  "folder": [
+   "..............",
+   "..............",
+   "..FFFF........",
+   "..ffffffffff..",
+   "..ffffffffff..",
+   "..fwwwwwwwff..",
+   "..ffffffffff..",
+   "..ffffffffff..",
+   "..............",
+   "..............",
+   ".............."
+  ],
+  "ballot": [
+   "..............",
+   "..............",
+   "....wwwww.....",
+   "....wwwww.....",
+   "....wwrrw.....",
+   "....wrrrw.....",
+   "....wwrww.....",
+   "....wwwww.....",
+   "....WWWWW.....",
+   "..............",
+   ".............."
+  ],
+  "votebox": [
+   "..............",
+   "...gggggggg...",
+   "..gggxxxxggg..",
+   "..bbbbbbbbbb..",
+   "..bwwwwwwwwb..",
+   "..bwwrrrrwwb..",
+   "..bwwrwwrwwb..",
+   "..bwwrrrrwwb..",
+   "..bwwwwwwwwb..",
+   "..bbbbbbbbbb..",
+   ".............."
+  ],
+  "bento": [
+   "..............",
+   "..............",
+   "..............",
+   "...RRRRRRRR...",
+   "...RyyyyyyR...",
+   "...RyyyrryR...",
+   "...RyyyyyyR...",
+   "...RRRRRRRR...",
+   "..............",
+   "..............",
+   ".............."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "z": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "flyer"
+  }
+ ],
+ "frames": [
+  {
+   "name": "flyer",
+   "layers": {
+    "art": {
+     "rows": "flyer"
+    }
+   }
+  },
+  {
+   "name": "comment",
+   "layers": {
+    "art": {
+     "rows": "comment"
+    }
+   }
+  },
+  {
+   "name": "folder",
+   "layers": {
+    "art": {
+     "rows": "folder"
+    }
+   }
+  },
+  {
+   "name": "ballot",
+   "layers": {
+    "art": {
+     "rows": "ballot"
+    }
+   }
+  },
+  {
+   "name": "votebox",
+   "layers": {
+    "art": {
+     "rows": "votebox"
+    }
+   }
+  },
+  {
+   "name": "bento",
+   "layers": {
+    "art": {
+     "rows": "bento"
+    }
+   }
+  }
+ ],
+ "clips": {
+  "flyer": {
+   "frames": [
+    "flyer"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  },
+  "comment": {
+   "frames": [
+    "comment"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  },
+  "folder": {
+   "frames": [
+    "folder"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  },
+  "ballot": {
+   "frames": [
+    "ballot"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  },
+  "votebox": {
+   "frames": [
+    "votebox"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  },
+  "bento": {
+   "frames": [
+    "bento"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  }
+ }
+}

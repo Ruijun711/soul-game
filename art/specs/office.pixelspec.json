@@ -1,0 +1,132 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "office",
+ "canvas": [
+  66,
+  58
+ ],
+ "anchor_px": [
+  33,
+  57
+ ],
+ "palette": {
+  "k": "#140c18",
+  "r": "#b82028",
+  "g": "#f0c040",
+  "w": "#e8dcc0",
+  "W": "#b8a888",
+  "d": "#20181c",
+  "L": "#a02020",
+  "l": "#e05030",
+  "t": "#6a4a30",
+  "b": "#3a6a9a"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "office": [
+   "..................................................................",
+   "..................................................................",
+   "..................................................................",
+   "..................................................................",
+   "....gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg....",
+   "....gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....ggrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrgg....",
+   "....gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg....",
+   "....gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg....",
+   "....tttttttttttttttttttttttttttttttttttttttttttttttttttttttttt....",
+   "....tttttttttttttttttttttttttttttttttttttttttttttttttttttttttt....",
+   "......WWWwwwwwwwtwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwtwwwwwwwww......",
+   "......WWWwwwwwwwtwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwtwwwwwwwww......",
+   "......WWWwwwwwwwtwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwtwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww......",
+   "......WWWwwbbbbbbbbbwwwwwwwwwwwwwwwwwwwwwwwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbbbbbwwwwwwwwwwwwwwwwwwwwwwwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbbbbbwwwwwwwwwwwwwwwwwwwwwwwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbbbbbwwwwwwwwwwwwwwwwwwwwwwwwwwbbbbbbbbbwwwww......",
+   "......WWWwwWWWWWWWWWwwwwddddddddddddddddddwwwwWWWWWWWWWwwwww......",
+   "......WWWwwbbbbbbbbbwwwwddddddddddddddddddwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbbbbbwwwwddddddddddddddddddwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbbbbbwwwwddddddddddddddddddwwwwbbbbbbbbbwwwww......",
+   "......WWWwwbbbbbLbbbwwwwddddddddddddddddddwwwwbbbbLbbbbwwwww......",
+   "......WWWwwbbbbLLLbbwwwwddddddddddddddddddwwwwbbbLLLbbbwwwww......",
+   "......WWWwwwwwLLLLLwwwwwddddddddddddddddddwwwwwwLLLLLwwwwwww......",
+   "......WWWwwwwwLllLLwwwwwddddddddddddddddddwwwwwwLllLLwwwwwww......",
+   "......WWWwwwwLLllLLLwwwwddddddddddddddddddwwwwwLLllLLLwwwwww......",
+   "......WWWwwwwwLllLLwwwwwddddddddddddddddddwwwwwwLllLLwwwwwww......",
+   "......WWWwwwwwLLLLLwwwwwddddddddddddddddddwwwwwwLLLLLwwwwwww......",
+   "......WWWwwwwwwLLLwwwwwwddddddddddddddddddwwwwwwwLLLwwwwwwww......",
+   "......WWWwwwwwwwLwwwwwwwddddddddddddddddddwwwwwwwwLwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWWwwwwwwwwwwwwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "......WWttttttttttttwwwwddddddddddddddddddwwwwwwwwwwwwwwwwww......",
+   "..................................................................",
+   ".................................................................."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "z": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "office"
+  }
+ ],
+ "frames": [
+  {
+   "name": "office",
+   "layers": {
+    "art": {
+     "rows": "office"
+    }
+   }
+  }
+ ],
+ "clips": {
+  "idle": {
+   "frames": [
+    "office"
+   ],
+   "duration_ms": 1000,
+   "loop": true
+  }
+ },
+ "variants": {
+  "dark": {
+   "d": "#20181c",
+   "L": "#602020",
+   "l": "#803020"
+  },
+  "lit": {
+   "d": "#ffd27a",
+   "L": "#e83030",
+   "l": "#ffe080"
+  }
+ }
+}

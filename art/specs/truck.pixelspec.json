@@ -1,0 +1,163 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "truck",
+ "canvas": [
+  74,
+  44
+ ],
+ "anchor_px": [
+  37,
+  43
+ ],
+ "palette": {
+  "k": "#141018",
+  "w": "#f4f0e0",
+  "r": "#d83030",
+  "u": "#3a70c8",
+  "U": "#24489a",
+  "x": "#a8e0ff",
+  "m": "#9aa0b0",
+  "M": "#5a6070",
+  "t": "#2a2a30",
+  "T": "#707078",
+  "y": "#ffe060",
+  "g": "#e0b040"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "drive0": [
+   "..........................................................................",
+   "..........................................................................",
+   "..........................................................................",
+   "............mmmmmmmmmm..........mmmmmmmmmm................................",
+   ".............mmmmmmmm............mmmmmmmm.................................",
+   "..............mMMMMm..............mMMMMm..................................",
+   "...............mmmm................mmmm...................................",
+   "................mm..................mm....................................",
+   "..........................................................................",
+   "................MM..................MM....................................",
+   "................MM..................MM....................................",
+   "................MM..................MM....................................",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr........................",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuyyy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuyyy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUUy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUU........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUU........",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrUUUUUUUUUUUUUUUU........",
+   "....MMMMMMMMMMMMMtMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtMMMMMMMMMMMM......",
+   "....MMMMMMMMMMtttttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtttttttMMMMMMMMM......",
+   "....MMMMMMMMMtttttttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtttttttttMMMMMMMM......",
+   "....MMMMMMMMMttttTttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMttttTttttMMMMMMMM......",
+   ".............tttTTTttt.............................tttTTTttt..............",
+   "............ttTTTTTTTtt...........................ttTTTTTTTtt.............",
+   ".............tttTTTttt.............................tttTTTttt..............",
+   ".............ttttTtttt.............................ttttTtttt..............",
+   ".............ttttttttt.............................ttttttttt..............",
+   "..............ttttttt...............................ttttttt...............",
+   ".................t.....................................t..................",
+   ".........................................................................."
+  ],
+  "drive1": [
+   "..........................................................................",
+   "..........................................................................",
+   "..........................................................................",
+   "............mmmmmmmmmm..........mmmmmmmmmm................................",
+   ".............mmmmmmmm............mmmmmmmm.................................",
+   "..............mMMMMm..............mMMMMm..................................",
+   "...............mmmm................mmmm...................................",
+   "................mm..................mm....................................",
+   "..........................................................................",
+   "................MM..................MM....................................",
+   "................MM..................MM....................................",
+   "................MM..................MM....................................",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr........................",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrr........................",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuxxxxxxxxxxuuuu........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuyyy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrruuuuuuuuuuuuuuyyy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUUy.......",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUU........",
+   "......rrwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwrrUUUUUUUUUUUUUUUU........",
+   "......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrUUUUUUUUUUUUUUUU........",
+   "....MMMMMMMMMMMMMtMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtMMMMMMMMMMMM......",
+   "....MMMMMMMMMMtttttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtttttttMMMMMMMMM......",
+   "....MMMMMMMMMtttttttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMtttttttttMMMMMMMM......",
+   "....MMMMMMMMMttTtTttttMMMMMMMMMMMMMMMMMMMMMMMMMMMMMttTtTttttMMMMMMMM......",
+   ".............tttTTTttt.............................tttTTTttt..............",
+   "............tttTTTTTttt...........................tttTTTTTttt.............",
+   ".............tttTTTttt.............................tttTTTttt..............",
+   ".............ttttTtTtt.............................ttttTtTtt..............",
+   ".............ttttttttt.............................ttttttttt..............",
+   "..............ttttttt...............................ttttttt...............",
+   ".................t.....................................t..................",
+   ".........................................................................."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "z": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "drive0"
+  }
+ ],
+ "frames": [
+  {
+   "name": "drive0",
+   "layers": {
+    "art": {
+     "rows": "drive0"
+    }
+   }
+  },
+  {
+   "name": "drive1",
+   "layers": {
+    "art": {
+     "rows": "drive1"
+    }
+   }
+  }
+ ],
+ "clips": {
+  "drive": {
+   "frames": [
+    "drive0",
+    "drive1"
+   ],
+   "duration_ms": 90,
+   "loop": true
+  }
+ }
+}
